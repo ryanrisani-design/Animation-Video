@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:DejaVu;src:local("DejaVu Sans")}*{box-sizing:border-box}
+html,body{margin:0;background:#080d19}
+#main{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0a1222;color:#fff;font-family:DejaVu,Arial,sans-serif}
+svg{position:absolute;inset:0;width:1080px;height:1920px}
+.kicker{font-size:30px;letter-spacing:7px;font-weight:800;fill:#a8c7df}
+.headline{font-size:92px;font-weight:900;letter-spacing:-3px;fill:#fff}
+.subline{font-size:42px;font-weight:700;fill:#d8e5f2}
+.caption{position:absolute;left:7%;right:7%;bottom:11%;min-height:86px;display:grid;place-items:center;text-align:center;z-index:90;font-size:48px;line-height:1.12;font-weight:900;color:#fff;text-shadow:0 3px 14px #000;background:linear-gradient(90deg,transparent,rgba(5,12,25,.84) 12%,rgba(5,12,25,.84) 88%,transparent);padding:16px 28px;opacity:0}
+.scene{opacity:0}
+.money{fill:#80e7b0;stroke:#174f43;stroke-width:5}
+.person{stroke:#070b12;stroke-width:34;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.personHead{fill:#070b12;stroke:#070b12;stroke-width:8}
+.personShirt{fill:#070b12}
+.glow{filter:url(#glow)}
+</style>
+<style id="hf-cloud-preview-sizing">html,body{width:100%;height:100%;margin:0}</style></head>
+<body>
+<div id="main" data-composition-id="main" data-width="1080" data-height="1920" data-duration="58.72">
+<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" aria-label="Animasi ekonomi semua orang mendadak kaya">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#102b49"/><stop offset=".62" stop-color="#375a75"/><stop offset="1" stop-color="#f3a66b"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff1a6"/><stop offset="1" stop-color="#e9a928"/></linearGradient>
+ <linearGradient id="city" x2="0" y2="1"><stop stop-color="#34506b"/><stop offset="1" stop-color="#17273b"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff7777"/><stop offset="1" stop-color="#bc354c"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="22" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".35"/></filter>
+ <pattern id="windows" width="72" height="82" patternUnits="userSpaceOnUse"><rect x="13" y="14" width="35" height="42" rx="5" fill="#9bd4e5" opacity=".48"/></pattern>
+ <g id="stick">
+  <circle class="personHead" cx="0" cy="-142" r="43"/>
+  <path class="person" d="M0 -92 L0 52 M0 -52 L-66 3 M0 -52 L64 2 M0 52 L-48 133 M0 52 L50 133"/>
+ </g>
+ <g id="bill"><rect width="112" height="58" rx="8" class="money"/><circle cx="56" cy="29" r="17" fill="none" stroke="#174f43" stroke-width="4"/><path d="M14 15h15M83 43h15" stroke="#174f43" stroke-width="4"/></g>
+ <g id="house"><path d="M0 90L110 0l110 90v155H0z" fill="#f1c58d" stroke="#6d4d43" stroke-width="10"/><path d="M-18 92L110 -12 238 92" fill="none" stroke="#a94f4a" stroke-width="24" stroke-linejoin="round"/><rect x="84" y="145" width="54" height="100" fill="#805b4d"/><rect x="23" y="116" width="48" height="48" fill="#9ed9ed"/><rect x="151" y="116" width="48" height="48" fill="#9ed9ed"/></g>
+ <g id="car"><path d="M10 80l30-55h120l48 55 18 12v62H0V98z" fill="#58c8d8" stroke="#15394b" stroke-width="9"/><path d="M56 31h88l29 48H29z" fill="#bcecf2"/><circle cx="47" cy="153" r="22" fill="#111b2a"/><circle cx="174" cy="153" r="22" fill="#111b2a"/></g>
+</defs>
+
+<!-- Scene 1: world wakes up -->
+<g id="scene1" class="scene">
+ <rect width="1080" height="1920" fill="url(#sky)"/>
+ <circle cx="840" cy="300" r="150" fill="#ffd98b" opacity=".8" class="glow"/>
+ <g opacity=".9" fill="url(#city)">
+  <path d="M0 840V520h160v320M145 840V390h175v450M300 840V570h160v270M440 840V430h190v410M620 840V550h145v290M760 840V360h190v480M930 840V510h150v330"/>
+ </g>
+ <g fill="url(#windows)" opacity=".9"><path d="M0 520h160v320H0zM145 390h175v450H145zM300 570h160v270H300zM440 430h190v410H440zM620 550h145v290H620zM760 360h190v480H760zM930 510h150v330H930z"/></g>
+ <path d="M0 840Q540 760 1080 840V1920H0z" fill="#1d3346"/>
+ <path d="M0 1220Q540 1080 1080 1220V1920H0z" fill="#263f50"/>
+ <g filter="url(#shadow)">
+  <use href="#bill" x="90" y="400" transform="rotate(-18 146 429) scale(1.3)"/>
+  <use href="#bill" x="760" y="520" transform="rotate(20 816 549) scale(1.1)"/>
+  <use href="#bill" x="470" y="280" transform="rotate(8 526 309) scale(1.4)"/>
+  <use href="#bill" x="260" y="700" transform="rotate(25 316 729)"/>
+ </g>
+ <g transform="translate(330 1510) scale(1.5)"><use href="#stick"/></g>
+ <g transform="translate(720 1540) scale(1.35)"><use href="#stick"/></g>
+ <text x="540" y="160" text-anchor="middle" class="kicker">BAYANGKAN JIKA...</text>
+ <text x="540" y="285" text-anchor="middle" class="headline">SEMUA ORANG</text>
+ <text x="540" y="390" text-anchor="middle" class="headline" fill="#ffe28a">MENDADAK KAYA?</text>
+ <g fill="#ffe28a"><path d="M520 510l28 55 61 9-44 43 10 61-55-29-55 29 10-61-44-43 61-9z"/></g>
+</g>
+
+<!-- Scene 2: shopping frenzy -->
+<g id="scene2" class="scene">
+ <rect width="1080" height="1920" fill="#17263c"/>
+ <path d="M0 0H1080V500H0z" fill="#243f59"/>
+ <path d="M0 540H1080V1520H0z" fill="#e9d9bc"/>
+ <path d="M0 1520H1080V1920H0z" fill="#34485a"/>
+ <g filter="url(#shadow)">
+  <rect x="80" y="360" width="920" height="740" rx="35" fill="#f8f1e4"/>
+  <rect x="120" y="410" width="840" height="180" rx="18" fill="#2e5369"/>
+  <text x="540" y="520" font-size="68" font-weight="900" text-anchor="middle" fill="#fff">MEGA MALL</text>
+  <rect x="150" y="660" width="230" height="330" rx="15" fill="#d8eef1"/><rect x="425" y="660" width="230" height="330" rx="15" fill="#d8eef1"/><rect x="700" y="660" width="230" height="330" rx="15" fill="#d8eef1"/>
+  <use href="#car" x="710" y="720" transform="scale(.85) translate(120 110)"/>
+  <use href="#house" x="420" y="700" transform="scale(.72) translate(170 250)"/>
+ </g>
+ <g transform="translate(170 1300) scale(1.05)"><use href="#stick"/></g>
+ <g transform="translate(500 1350) scale(.92)"><use href="#stick"/></g>
+ <g transform="translate(820 1300) scale(1.08)"><use href="#stick"/></g>
+ <g fill="#f4b54a" stroke="#9c612a" stroke-width="8"><path d="M105 1200h130l-12 150H117z"/><path d="M410 1190h140l-12 160H422z"/><path d="M720 1190h145l-12 160H732z"/></g>
+ <g fill="none" stroke="#f7c65e" stroke-width="16"><path d="M130 1200q40-90 80 0M440 1190q40-90 80 0M750 1190q40-90 80 0"/></g>
+ <text x="540" y="170" text-anchor="middle" class="headline">SEMUA BELANJA!</text>
+ <text x="540" y="250" text-anchor="middle" class="subline">Rumah • mobil • liburan • makanan</text>
+</g>
+
+<!-- Scene 3: limited supply -->
+<g id="scene3" class="scene">
+ <rect width="1080" height="1920" fill="#1c3348"/>
+ <text x="540" y="180" text-anchor="middle" class="headline">TAPI STOKNYA?</text>
+ <text x="540" y="260" text-anchor="middle" class="subline">Tidak bertambah secepat uang</text>
+ <g transform="translate(90 450) scale(1.12)" filter="url(#shadow)"><use href="#house"/></g>
+ <g transform="translate(670 490) scale(1.15)" filter="url(#shadow)"><use href="#car"/></g>
+ <g transform="translate(140 960)">
+  <rect width="800" height="300" rx="28" fill="#f5e6c7"/>
+  <path d="M0 170H800" stroke="#d3b98c" stroke-width="8"/>
+  <g fill="#7ebc61"><path d="M95 160q20-100 55-100t55 100M230 160q20-100 55-100t55 100M365 160q20-100 55-100t55 100M500 160q20-100 55-100t55 100M635 160q20-100 55-100t55 100"/></g>
+  <g fill="#e85d56"><circle cx="150" cy="135" r="23"/><circle cx="285" cy="135" r="23"/><circle cx="420" cy="135" r="23"/><circle cx="555" cy="135" r="23"/><circle cx="690" cy="135" r="23"/></g>
+ </g>
+ <g transform="translate(280 1510) scale(.95)"><use href="#stick"/></g>
+ <g transform="translate(540 1510) scale(.95)"><use href="#stick"/></g>
+ <g transform="translate(800 1510) scale(.95)"><use href="#stick"/></g>
+ <path d="M120 1760H960" stroke="#f6c86b" stroke-width="12" stroke-linecap="round"/>
+</g>
+
+<!-- Scene 4: inflation -->
+<g id="scene4" class="scene">
+ <rect width="1080" height="1920" fill="#261e35"/>
+ <text x="540" y="170" text-anchor="middle" class="headline">HARGA MELONJAK!</text>
+ <text x="540" y="250" text-anchor="middle" class="subline">Uang banyak, barang tetap terbatas</text>
+ <g transform="translate(90 430)">
+  <rect width="900" height="930" rx="38" fill="#f3eee3"/>
+  <path d="M110 750V250M110 750H800" stroke="#536579" stroke-width="12"/>
+  <path d="M160 670L300 570 440 490 580 320 750 170" fill="none" stroke="#e84e59" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e84e59"><path d="M750 170l-15 100 90-80z"/></g>
+  <g fill="#2b3d54" font-size="46" font-weight="900"><text x="120" y="840">HARGA</text><text x="590" y="840">WAKTU</text></g>
+  <g fill="#e84e59" font-size="62" font-weight="900"><text x="180" y="150">x2</text><text x="390" y="150">x5</text><text x="620" y="150">x10</text></g>
+ </g>
+ <g transform="translate(540 1570) scale(1.1)"><use href="#stick"/></g>
+ <g fill="#ffe28a"><use href="#bill" x="120" y="1510" transform="rotate(-12 176 1539)"/><use href="#bill" x="790" y="1500" transform="rotate(15 846 1529)"/></g>
+ <text x="540" y="1800" text-anchor="middle" font-size="48" font-weight="900" fill="#fff">MILIARAN TAK LAGI ISTIMEWA</text>
+</g>
+
+<!-- Scene 5: workers disappear -->
+<g id="scene5" class="scene">
+ <rect width="1080" height="1920" fill="#172d3a"/>
+ <text x="540" y="165" text-anchor="middle" class="headline">SIAPA YANG BEKERJA?</text>
+ <text x="540" y="245" text-anchor="middle" class="subline">Jika banyak orang memilih berhenti...</text>
+ <g transform="translate(50 410)">
+  <rect width="450" height="550" rx="26" fill="#43515d"/>
+  <path d="M0 190H450" stroke="#7d8b92" stroke-width="18"/>
+  <rect x="45" y="100" width="350" height="80" rx="12" fill="#e5b55d"/>
+  <text x="220" y="155" font-size="42" text-anchor="middle" font-weight="900" fill="#243343">KONSTRUKSI</text>
+  <path d="M90 390V220M90 220H350M330 220V330" stroke="#f1c36d" stroke-width="22" fill="none"/>
+  <path d="M170 550l55-90 55 90" stroke="#1c2732" stroke-width="25" fill="none"/>
+  <g transform="translate(250 420) scale(.55)"><use href="#stick"/></g>
+  <g transform="translate(120 470) scale(.45)"><use href="#stick"/></g>
+ </g>
+ <g transform="translate(580 410)">
+  <rect width="450" height="550" rx="26" fill="#d9e1c4"/>
+  <path d="M0 420H450" stroke="#795a42" stroke-width="20"/>
+  <g fill="#76a75a"><path d="M40 420q15-160 55-190t55 190M160 420q15-160 55-190t55 190M280 420q15-160 55-190t55 190"/></g>
+  <g fill="#e4b65d"><circle cx="95" cy="350" r="22"/><circle cx="215" cy="350" r="22"/><circle cx="335" cy="350" r="22"/></g>
+  <text x="225" y="105" font-size="42" text-anchor="middle" font-weight="900" fill="#263b35">PERTANIAN</text>
+ </g>
+ <g transform="translate(80 1120)">
+  <rect width="920" height="430" rx="26" fill="#e8eceb"/>
+  <rect x="40" y="45" width="840" height="120" rx="16" fill="#4c6878"/>
+  <text x="460" y="125" text-anchor="middle" font-size="54" font-weight="900" fill="#fff">LAYANAN KOTA TERGANGGU</text>
+  <g fill="#78838b"><rect x="75" y="230" width="190" height="130" rx="12"/><rect x="365" y="230" width="190" height="130" rx="12"/><rect x="655" y="230" width="190" height="130" rx="12"/></g>
+  <g fill="#fff" font-size="34" font-weight="900" text-anchor="middle"><text x="170" y="310">SAMPAH</text><text x="460" y="310">RUMAH</text><text x="750" y="310">MAKANAN</text></g>
+ </g>
+ <path d="M80 1690H1000" stroke="#edb95f" stroke-width="12" stroke-linecap="round"/>
+</g>
+
+<!-- Scene 6: takeaway -->
+<g id="scene6" class="scene">
+ <rect width="1080" height="1920" fill="#101e32"/>
+ <circle cx="540" cy="760" r="360" fill="#244b5b" opacity=".7"/>
+ <g transform="translate(540 950) scale(1.55)"><use href="#stick"/></g>
+ <g transform="translate(160 1320) scale(.75)"><use href="#house"/></g>
+ <g transform="translate(720 1360) scale(.8)"><use href="#car"/></g>
+ <g fill="#80e7b0" opacity=".95"><use href="#bill" x="160" y="500" transform="rotate(-14 216 529)"/><use href="#bill" x="760" y="520" transform="rotate(18 816 549)"/></g>
+ <text x="540" y="180" text-anchor="middle" class="kicker">KESIMPULANNYA</text>
+ <text x="540" y="330" text-anchor="middle" class="headline">UANG BISA</text>
+ <text x="540" y="435" text-anchor="middle" class="headline" fill="#8ee8bd">MEMBELI</text>
+ <text x="540" y="1570" text-anchor="middle" class="subline">Tapi tidak otomatis menciptakan</text>
+ <text x="540" y="1640" text-anchor="middle" class="subline">rumah, makanan, tenaga, atau waktu.</text>
+ <text x="540" y="1800" text-anchor="middle" font-size="48" font-weight="900" fill="#ffe28a">DUNIA JADI LEBIH SEJAHTERA?</text>
+</g>
+</svg>
+<div class="caption" id="cap"></div>
+</div>
+<script src="./gsap.min.js"></script>
+<script src="./hf-helpers.js"></script>
+<script>
+const tl=gsap.timeline({paused:true});
+const scenes=[
+ {id:"#scene1",a:0,b:8.2},
+ {id:"#scene2",a:8.2,b:17.4},
+ {id:"#scene3",a:17.4,b:26.0},
+ {id:"#scene4",a:26.0,b:35.0},
+ {id:"#scene5",a:35.0,b:47.0},
+ {id:"#scene6",a:47.0,b:58.72}
+];
+scenes.forEach((s,i)=>{
+ tl.set(s.id,{opacity:0,scale:.97,transformOrigin:"50% 50%"},0);
+ tl.to(s.id,{opacity:1,scale:1,duration:.65,ease:"power2.out"},s.a);
+ if(i<scenes.length-1) tl.to(s.id,{opacity:0,duration:.5,ease:"power1.in"},s.b-.5);
+});
+tl.fromTo("#scene1 .headline",{y:28,opacity:0},{y:0,opacity:1,duration:.7,stagger:.14,ease:"back.out(1.5)"},.3);
+tl.fromTo("#scene2 .headline",{y:30,opacity:0},{y:0,opacity:1,duration:.7,ease:"power3.out"},8.5);
+tl.fromTo("#scene3 .headline",{scale:.8,opacity:0},{scale:1,opacity:1,duration:.7,ease:"back.out(1.4)"},17.7);
+tl.fromTo("#scene4 path",{drawSVG:0},{drawSVG:100,duration:2,ease:"power2.out"},28);
+tl.fromTo("#scene5 .headline",{y:35,opacity:0},{y:0,opacity:1,duration:.7,ease:"power3.out"},35.3);
+tl.fromTo("#scene6 .headline",{y:35,opacity:0},{y:0,opacity:1,duration:.8,stagger:.12,ease:"power3.out"},47.3);
+tl.to("#scene1 use[href='#bill'],#scene4 use[href='#bill']",{y:"+=28",rotation:12,duration:1.8,repeat:2,yoyo:true,ease:"sine.inOut",stagger:.2},1);
+tl.to("#scene2 use[href='#stick']",{y:-16,duration:.45,repeat:5,yoyo:true,stagger:.2,ease:"sine.inOut"},10);
+tl.to("#scene5 g[transform*='scale(.55)']",{x:24,duration:1.2,repeat:2,yoyo:true,ease:"sine.inOut"},37);
+tl.to("#scene6 circle",{scale:1.12,opacity:.5,duration:3,ease:"sine.inOut"},49);
+window.__timelines=window.__timelines||{};
+window.__timelines.main=tl;
+</script>
+<script src="./runtime.min.js"></script></body>
+</html>
